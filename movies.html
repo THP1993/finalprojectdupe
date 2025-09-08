@@ -29,10 +29,24 @@
               <span class="logo__text">Film Fanatics</span>
             </div>
             <div class="links">
-              <a href="#" class="link">About</a>
-              <a href="#" class="link">Movies</a>
+              <a href="index.html" class="link">Home</a>
+              <a href="movies.html" class="link">Movies</a>
               <a href="#" class="btn-contact">Contact Us</a>
             </div>
+     <button class="btn__menu" onclick="openMenu()">
+      <i class="fa-solid fa-film"></i>
+    </button>
+
+    <div class="menu__backdrop">
+      <button class="btn__menu btn__menu--close" onclick="closeMenu()">
+        <i class="fas fa-times"></i>
+      </button>
+      <ul class="menu__links">
+        <li class="menu__list"><a href="#" class="menu__link">Home</a></li>
+        <li class="menu__list"><a href="movies.html" class="menu__link">Movies</a></li>
+        <li class="menu__list"><a href="#" class="menu__link">Contact</a></li>
+      </ul>
+    </div>
           </div>
           <div class="input-wrapper">
             <div class="input-icon-container">
@@ -57,10 +71,16 @@
           </div>
           </div>
         </nav>
-    <body>
-        <section class="search__results">
-          <div class="search__results--container" id="searchResults"></div>
+<div id="bg-icons" aria-hidden="true"></div>
 
-          </section>
+<div class="body__wrapper">
+  <section class="search__results">
+    
+    
+    <div class="search__results--container" id="searchResults"></div>
+    <div id="loadingIndicator" class="loading hidden"><i class="fa-solid fa-spinner"></i></div>
+  </section>
+</div>
   </body>
+  </div>
 </html>
