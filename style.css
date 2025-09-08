@@ -16,21 +16,18 @@ body {
   overflow-x: hidden;
 }
 
- li{
-   list-style: none;
+li {
+  list-style: none;
 }
 
-
-a{
-   background: none;
+a {
+  background: none;
   text-decoration: none;
-
 }
 
 button {
   cursor: pointer;
 }
-
 
 .red {
   color: rgb(209, 0, 0);
@@ -76,6 +73,9 @@ button {
 }
 
 .btn-contact {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
   color: rgb(255, 255, 255);
   font-size: 24px;
   text-decoration: none;
@@ -90,7 +90,7 @@ button {
 .link:hover,
 .btn-contact:hover,
 .search__btn:hover {
-  color:rgb(209, 0, 0);
+  color: rgb(209, 0, 0);
   background-color: rgb(255, 255, 255);
 }
 
@@ -101,10 +101,9 @@ button {
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
-   margin-right: 24px;
 
+  flex-shrink: 0;
+  margin-right: 24px;
 }
 
 .logo__img {
@@ -114,13 +113,15 @@ button {
 
 .logo__text {
   font-size: 28px;
-  color:rgb(209, 0, 0);
+  color: rgb(209, 0, 0);
   font-family: "Alatsi", serif;
   text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.344);
-}
-
-.links {
-
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.2;
+  white-space: nowrap;
 }
 
 .link {
@@ -187,9 +188,8 @@ button {
 
 .input__wrapper.horizontal .input {
   flex: 1;
-  max-width: none; 
+  max-width: none;
 }
-
 
 h2 {
   background: none;
@@ -231,25 +231,25 @@ h2 {
 }
 
 .image-wrapper {
-  position: relative;     
+  position: relative;
   z-index: 0;
   display: flex;
   justify-content: center;
   align-items: center;
   width: 100%;
-  margin-top: 32px;       
+  margin-top: 32px;
   background: none;
 }
 
 .landing-img {
-  position: relative;    
+  position: relative;
   width: 100%;
   max-width: 600px;
   height: auto;
   object-fit: contain;
-  margin-top: 32px;   
- background: transparent !important;
-  z-index: -1;  
+  margin-top: 32px;
+  background: transparent !important;
+  z-index: -1;
 }
 
 .input__container,
@@ -286,7 +286,7 @@ h2 {
   border-radius: 90px;
   border: 2px solid rgb(209, 0, 0);
   width: 100%;
-  max-width: 700px; 
+  max-width: 700px;
   text-align: center;
   background: none;
 }
@@ -313,31 +313,28 @@ h2 {
   font-size: 40px;
   text-align: center;
   color: rgb(209, 0, 0);
-   padding-right: 20px;
-   margin-left: auto;
-   z-index: 100;
-  
+  padding-right: 20px;
+  margin-left: auto;
+  z-index: 100;
 }
 
 .menu__backdrop {
-  position: fixed; 
+  position: fixed;
   top: 0;
   left: 0;
   right: 0;
   bottom: 0;
   background-color: rgb(209, 0, 0);
   z-index: 100;
-  display: none; 
+  display: none;
   justify-content: center;
   align-items: center;
 }
 
-
-.menu--open .menu__backdrop{
+.menu--open .menu__backdrop {
   display: flex;
   z-index: 100;
 }
-
 
 .btn__menu--close {
   position: absolute;
@@ -347,7 +344,7 @@ h2 {
   color: rgb(255, 255, 255);
 }
 
-.fa-times{
+.fa-times {
   background: none;
 }
 
@@ -355,25 +352,22 @@ h2 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;     
-  height: 100vh;               
-  width: 100%;                 
-  gap: 24px;                   
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  gap: 24px;
   background: none;
 }
 
 .menu__list {
   padding: 32px 0;
   background: none;
-  
 }
-
 
 .menu__link {
   font-size: 40px;
   color: rgb(255, 255, 255);
 }
-
 
 /*backgroundimg stuff*/
 
@@ -405,15 +399,103 @@ h2 {
 
 /* responsive */
 
-@media (max-width: 760px) {
-   .nav__links {
-    display: none;
+@media (max-width: 1024px) {
+  .logo__img {
+    height: 64px;
   }
 
-  .btn__menu {
-    display: block;
+  .logo__text {
+    font-size: 24px;
+  }
+
+  .link,
+  .btn-contact {
+    font-size: 20px;
+  }
+
+  .nav__links {
+    gap: 16px;
+    padding-right: 24px;
+  }
+
+  .searchbar-body--text {
+    font-size: 42px;
+  }
+
+  .searchbar-body--para {
+    font-size: 28px;
+  }
+
+  .input {
+    max-width: 600px;
+    font-size: 18px;
+    padding: 14px 20px;
+  }
+
+  .search__btn {
+    padding: 10px 20px;
+    font-size: 18px;
   }
 }
 
+@media (max-width: 640px) {
+  .logo__img {
+    height: 52px;
+  }
 
- 
+  .logo__text {
+    font-size: 20px;
+    line-height: 1.1;
+  }
+
+  .searchbar-body--text {
+    font-size: 32px;
+  }
+
+  .searchbar-body--para {
+    font-size: 20px;
+  }
+
+  .input {
+    max-width: 520px;
+    font-size: 16px;
+  }
+
+  .search__btn svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav__links {
+    display: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .logo__img {
+    height: 48px;
+  }
+
+  .logo__text {
+    font-size: 18px;
+  }
+
+  .searchbar-body--text {
+    font-size: 28px;
+  }
+
+  .searchbar-body--para {
+    font-size: 18px;
+  }
+
+  .input {
+    max-width: 100%;
+    font-size: 16px;
+    padding: 12px 16px;
+  }
+
+  .search__btn {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+}
